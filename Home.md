@@ -12,37 +12,37 @@ It contains rules, best practices, folder structures, and guidelines to ensure c
 
 ### 🔧 Backend Development
 
-* [[Development Rules]](./backend/DEVELOPMENT_RULES.md)
-* [[Folder Structure Guidelines]](./backend/FOLDER_STRUCTURE.md)
+* [Development Rules](./backend/DEVELOPMENT_RULES.md)
+* [Folder Structure Guidelines](./backend/FOLDER_STRUCTURE.md)
 
 
 ---
 
 ### 🎨 Frontend Development *(Coming Soon)*
 
-* [[Development Rules](https://chatgpt.com/c/frontend/DEVELOPMENT_RULES.md)](./frontend/DEVELOPMENT_RULES.md)
-* [[Folder Structure Guidelines](https://chatgpt.com/c/frontend/FOLDER_STRUCTURE.md)](./frontend/FOLDER_STRUCTURE.md)
-* [[Component Design Standards](https://chatgpt.com/c/frontend/COMPONENT_GUIDE.md)](./frontend/COMPONENT_GUIDE.md)
-* [[Styling & Theming](https://chatgpt.com/c/frontend/STYLING.md)](./frontend/STYLING.md)
+* [Development Rules](./frontend/DEVELOPMENT_RULES.md)
+* [Folder Structure Guidelines](./frontend/FOLDER_STRUCTURE.md)
+* [Component Design Standards](./frontend/COMPONENT_GUIDE.md)
+* [Styling & Theming](./frontend/STYLING.md)
 
 ---
 
 ### 📱 Mobile Development *(Coming Soon)*
 
-* [[Development Rules](https://chatgpt.com/c/mobile/DEVELOPMENT_RULES.md)](./mobile/DEVELOPMENT_RULES.md)
-* [[Folder Structure Guidelines](https://chatgpt.com/c/mobile/FOLDER_STRUCTURE.md)](./mobile/FOLDER_STRUCTURE.md)
-* [[API Integration](https://chatgpt.com/c/mobile/API_INTEGRATION.md)](./mobile/API_INTEGRATION.md)
-* [[State Management](https://chatgpt.com/c/mobile/STATE_MANAGEMENT.md)](./mobile/STATE_MANAGEMENT.md)
+* [Development Rules](./mobile/DEVELOPMENT_RULES.md)
+* [Folder Structure Guidelines](./mobile/FOLDER_STRUCTURE.md)
+* [API Integration](./mobile/API_INTEGRATION.md)
+* [State Management](./mobile/STATE_MANAGEMENT.md)
 
 ---
 
 ## 🚀 General Guidelines
 
-* [[Code Review Process](https://chatgpt.com/c/general/CODE_REVIEW.md)](./general/CODE_REVIEW.md)
-* [[Git Workflow](https://chatgpt.com/c/general/GIT_WORKFLOW.md)](./general/GIT_WORKFLOW.md)
-* [[Branch Naming Conventions](https://chatgpt.com/c/general/BRANCH_NAMING.md)](./general/BRANCH_NAMING.md)
-* [[Testing Strategy](https://chatgpt.com/c/general/TESTING_GUIDE.md)](./general/TESTING_GUIDE.md)
-* [[Security Best Practices](https://chatgpt.com/c/general/SECURITY.md)](./general/SECURITY.md)
+* [Code Review Process](./general/CODE_REVIEW.md)
+* [Git Workflow](./general/GIT_WORKFLOW.md)
+* [Branch Naming Conventions](./general/BRANCH_NAMING.md)
+* [Testing Strategy](./general/TESTING_GUIDE.md)
+* [Security Best Practices](./general/SECURITY.md)
 
 ---
 
