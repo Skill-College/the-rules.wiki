@@ -12,8 +12,8 @@ It contains rules, best practices, folder structures, and guidelines to ensure c
 
 ### 🔧 Backend Development
 
-* [[Development Rules](https://chatgpt.com/c/backend/DEVELOPMENT_RULES.md)](./backend/DEVELOPMENT_RULES.md)
-* [[Folder Structure Guidelines](https://chatgpt.com/c/backend/FOLDER_STRUCTURE.md)](./backend/FOLDER_STRUCTURE.md)
+* [[Development Rules]](./backend/DEVELOPMENT_RULES.md)
+* [[Folder Structure Guidelines]](./backend/FOLDER_STRUCTURE.md)
 
 
 ---
