@@ -1,3 +1,4 @@
+# ⚖️ Skill College – Quality & Accountability Policy  
 
 > “Quality means doing it right when no one is looking.” – Henry Ford  
 
@@ -43,6 +44,16 @@ The **CTO** will decide which team (Backend, Frontend, or Mobile) and which indi
 - **Developer Responsibility**: Must disclose known issues, must test thoroughly.  
 - **Manager Responsibility**: Ensure review & testing before approval, cover missing scenarios.  
 - **New/Unknown Scenarios**: If unpredictable → No penalties.  
+
+---
+
+## 🎁 Bug Finder Rewards (Optional)  
+At times, **non-development team members** (QA, Product, Support, or even other staff) may identify bugs before customers face them.  
+- In such cases, Skill College **may provide a token reward** to acknowledge their contribution.  
+- This is **not guaranteed** and will be at management’s discretion.  
+- Rewards can be in the form of vouchers, recognition, or small monetary bonuses.  
+
+> “Finding a bug early saves a hundred users from frustration — and that’s worth celebrating.”  
 
 ---
 
