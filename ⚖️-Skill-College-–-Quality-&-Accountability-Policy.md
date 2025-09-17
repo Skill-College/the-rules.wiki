@@ -59,7 +59,6 @@ At times, **non-development team members** (QA, Product, Support, or even other 
 While penalties ensure discipline, we also encourage growth:  
 - Every bug will be discussed in retrospectives.  
 - Learning points shared across teams.  
-- 3 months bug-free → rewarded & recognized.  
 
 > “Discipline is the bridge between goals and achievement.”  
 
