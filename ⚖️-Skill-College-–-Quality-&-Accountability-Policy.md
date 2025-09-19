@@ -25,9 +25,9 @@ This policy is designed to:
 
 | Level                 | Examples | Penalty | Liable |
 |------------------------|----------|---------|--------|
-| **Critical (High Impact)** | Data loss, payment failure, crash, login issues | ₹3,000 | Developer + Manager |
-| **Major (Medium Impact)**   | Wrong calc, broken features, security warnings | ₹2,000 | Manager (Developer if negligence) |
-| **Minor (Low Impact)**      | Typos, small UI mismatch, console warnings | ₹1,000 | Manager (Developer if careless) |
+| **Critical (High Impact)** | Data loss, payment failure, crash, login issues | ₹2,500 | Developer + Manager |
+| **Major (Medium Impact)**   | Wrong calc, broken features, security warnings | ₹500 | Manager (Developer if negligence) |
+| **Minor (Low Impact)**      | Typos, small UI mismatch, console warnings | ₹100 | Manager (Developer if careless) |
 
 ---
 
